@@ -1,6 +1,6 @@
-# Data Analytics Portfolio – Precious Okorocha
+# Hi, I'm Precious Okorocha
 
-Welcome to my data analytics portfolio. This repository showcases my projects in Excel, Power BI, SQL, and Python.
+Welcome to my data analytics profile. This repository showcases my projects in Excel, Power BI, SQL, and Python.
 
 ## About Me
 Data Analyst with a background in Economics Education, skilled in transforming raw data into actionable insights using Excel, Power BI, SQL, and Python.
